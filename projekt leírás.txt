@@ -1,0 +1,19 @@
+indító_hang: jelzi a játék indítását
+eredmény_hirdető_hang: jelizi az elért eredményeket.
+
+Generálunk 2 random számot melyet átalakítunk [8, 30] cm intervallumra 2 tizedesjegy pontossággal. 
+
+
+Ezután megjelenítjük a kijezőn a két sort és lejátszuk az indító_hang-ot:
+1. sor: Játékos1: X pont    Játékos2: Y pont
+2. sor: Feladat távolság: J1: T1 cm    J2:T2 cm
+
+Ezután addig vár míg meg nem nyomják a gombot.
+
+Amikor megnyomják, leolvassa a két távolságmérőről a jelenlegi távolságot. Majd összehasonlítsa a játékoshoz tartozó elvárt távolsággal.
+
+Ezután frissítjük a képernyőt és lejátszunk az eredmény_hirdető_hang-ot.
+1. sor: Megnöveljük a győztes játékos pontszámát 1-el.
+2. sor: Elért Távolság: J1: G1 cm   J2: G2 cm
+
+Ezután várunk 5 mp-et majd megismételjük a játékot, megtartva a pontszámokat.
